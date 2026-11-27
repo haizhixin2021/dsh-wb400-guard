@@ -33,7 +33,7 @@ const profileArg = argv.find((a) => !a.startsWith('--'));
 const profile = resolve(
   profileArg ??
     process.env.DSH_PROFILE_DIR ??
-    join(process.env.USERPROFILE ?? process.env.HOME ?? '.', '.dsh', 'profiles', 'desktop'),
+    join(process.env.USERPROFILE ?? process.env.HOME ?? '.', '.dsh', 'profiles', 'web'),
 );
 
 console.log(`插件源 : ${here}`);
