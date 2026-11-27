@@ -15,7 +15,7 @@ const argOf = (flag) => {
 };
 
 const dshHome = process.env.DSH_HOME || join(homedir(), '.dsh');
-const profileDir = process.env.DSH_PROFILE_DIR || join(dshHome, 'profiles', 'desktop');
+const profileDir = process.env.DSH_PROFILE_DIR || join(dshHome, 'profiles', 'web');
 
 const at = (s) => {
   if (!s) return '—';
