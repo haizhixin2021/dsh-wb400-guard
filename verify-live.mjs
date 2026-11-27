@@ -36,7 +36,7 @@ function minimalTrigger() {
  */
 async function loadCredential() {
   const profile =
-    process.env.DSH_PROFILE_DIR ?? join(process.env.USERPROFILE ?? process.env.HOME ?? '', '.dsh', 'profiles', 'desktop');
+    process.env.DSH_PROFILE_DIR ?? join(process.env.USERPROFILE ?? process.env.HOME ?? '', '.dsh', 'profiles', 'web');
 
   const candidates = [
     join(profile, 'node_modules', 'dsh-workbuddy-connect', 'lib', 'host-heartbeat-vU86u9aU.js'),
